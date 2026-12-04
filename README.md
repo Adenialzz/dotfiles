@@ -26,6 +26,7 @@ dotfiles/
 │   ├── prompts/                # 共享 prompts
 │   │   └── coding_system.md    # Claude / Codex 共享 system prompt
 │   ├── skills/                 # 可复用 skills
+│   │   ├── agent-collaboration/ # 多 Agent 协作 skill
 │   │   ├── blog-reviewer/      # 博文审阅 skill
 │   │   ├── consolidate/        # 内容整合 skill
 │   │   ├── data-processor/     # 数据处理 skill
